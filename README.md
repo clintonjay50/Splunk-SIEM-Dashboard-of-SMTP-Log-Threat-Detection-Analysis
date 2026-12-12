@@ -71,6 +71,12 @@ Inspecting the **Suspicious Emails** triage table highlights active phishing and
 ### 5. Suspicious IP Geo-Location
 The cluster map plots originating IP addresses (`id.orig_h`) globally, showing high concentrations across **North America, Europe, and Asia-Pacific** to assist analysts in identifying anomalous external infrastructure [1.2.1].
 
+## Recommended SOC Mitigations
+
+• Block High-Risk Extensions at the Gateway: Quarantine inbound .exe (4.60%) and .js (4.20%) attachments and inspect .zip (5.40%) archives in a sandbox.
+• Enforce Opportunistic/Strict TLS: Investigate the 175 unencrypted SMTP sessions (17.5%) and enforce STARTTLS across mail relays.
+• Enforce DMARC/SPF/DKIM & Internal Spoof Rules: Block external domains impersonating internal addresses (admin@company.com, ceo@company.com) and audit internal host 172.16.5.8 for unauthorized mail relay activity.
+
 # Splunk SPL Queries Used
 
 Below are representative Splunk SPL queries powering the dashboard panels:
