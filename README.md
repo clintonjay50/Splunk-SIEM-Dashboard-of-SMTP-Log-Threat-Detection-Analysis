@@ -4,8 +4,6 @@ An Interactive Splunk SIEM dashboard for security monitoring and log analysis pr
 
 A **Splunk Enterprise** security monitoring and threat-hunting dashboard built to analyze **Zeek-formatted SMTP logs**, detect phishing and Business Email Compromise (BEC) campaigns, audit unencrypted email transmissions, profile high-risk attachments, and map suspicious sender IP geolocations [1.2.1].
 
----
-
 ## 📋 Overview
 
 Email remains one of the primary attack vectors for malware delivery, credential harvesting, and internal spoofing. This project ingests structured SMTP connection logs into **Splunk** and uses **Search Processing Language (SPL)** queries to power a Dark-Mode Dashboard Studio / Classic XML security view for Security Operations Center (SOC) triage [1.2.1].
@@ -16,8 +14,6 @@ Email remains one of the primary attack vectors for malware delivery, credential
 * **Attachment Extension Auditing:** Separates clean messages (`none`) from attached payloads and isolates high-risk executable/script extensions (`.exe`, `.js`, `.zip`) [1.2.1].
 * **Phishing & Spoofing Triage Table:** Interactive log table surfacing timestamps (`ts`), session UIDs (`uid`), originating IPs (`id.orig_h`), senders (`mailfrom`), and suspicious `subject` lines [1.2.1].
 * **Geographic Threat Mapping:** Uses Splunk's `iplocation` and `geostats` commands to plot suspicious originating IPs across a world cluster map [1.2.1].
-
----
 
 ## 📊 Dashboard Analysis & Key Findings
 
@@ -75,14 +71,11 @@ Inspecting the **Suspicious Emails** triage table highlights active phishing and
 ### 5. Suspicious IP Geo-Location
 The cluster map plots originating IP addresses (`id.orig_h`) globally, showing high concentrations across **North America, Europe, and Asia-Pacific** to assist analysts in identifying anomalous external infrastructure [1.2.1].
 
----
-
-
-## 🔍 Splunk SPL Queries Used
+# Splunk SPL Queries Used
 
 Below are representative Splunk SPL queries powering the dashboard panels:
 
-### KPI Single Value Panels
+# KPI Single Value Panels
 ```splunk
 
 Total Events: index="smtp_json_log" | stats count,
