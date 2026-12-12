@@ -2,7 +2,7 @@
 An Interactive Splunk SIEM dashboard for security monitoring and log analysis project built to inspect SMTP traffic. It tracks total email volume, flags unencrypted transmissions, categorizes risky attachment extensions (such as .exe, .js, and .zip), identifies top senders, and maps suspicious source IP addresses by geolocation.
 # 🛡️ Splunk SMTP Threat Detection & Log Analysis Dashboard
 
-A **Splunk Enterprise** security monitoring and threat-hunting dashboard built to analyze **Zeek-formatted SMTP logs**, detect phishing and Business Email Compromise (BEC) campaigns, audit unencrypted email transmissions, profile high-risk attachments, and map suspicious sender IP geolocations [1.2.1].
+A **Splunk Enterprise** security monitoring and threat-hunting dashboard built to analyze formatted SMTP logs, detect phishing and Business Email Compromise (BEC) campaigns, audit unencrypted email transmissions, profile high-risk attachments, and map suspicious sender IP geolocations [1.2.1].
 
 ## 📋 Overview
 
